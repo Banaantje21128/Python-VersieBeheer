@@ -20,3 +20,5 @@ print(f"producti: {product}")
 
 print(f"quotient: {quotient}")
 
+print(f"som: {som}")
+print(f"verschillende getal: {verschil}")
