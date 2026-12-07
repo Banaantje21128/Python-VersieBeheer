@@ -19,3 +19,4 @@ print(f"verschillende getal: {verschil}")
 print(f"producti: {product}")
 
 print(f"quotient: {quotient}")
+print
