@@ -8,7 +8,7 @@ product = getal1 * getal2
 if getal2 != 0:
     quotient = getal1 / getal2
 else:
-    quotient = "neit mogelijk te delen door 0"
+    quotient = "niet mogelijk te delen door 0"
 
 print(f"Resultaat van {getal1} en {getal2}")
 
