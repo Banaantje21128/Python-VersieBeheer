@@ -6,7 +6,7 @@ import random
 WIDTH, HEIGHT = 480, 720
 FPS = 60
 
-ROAD_MARGIN = 60            # left/right margins outside the road
+ROAD_MARGIN = 60
 LANE_COUNT = 3
 LANE_MARKER_HEIGHT = 40
 LANE_MARKER_GAP = 30
