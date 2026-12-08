@@ -16,6 +16,6 @@ print(f"optellen: {som}")
 
 print(f"verschillende getal: {verschil}")
 
-print(f"producti: {product}")
+print(f"product: {product}")
 
 print(f"quotient: {quotient}")
